@@ -59,10 +59,12 @@ function displayScore() {
 if (scoreValue % 2 == 0 && score < scoreValue) {
   score +=2
 };
-c.font = "9rem 'Akaya Telivigala', cursive";
+/* Smaller text on phones, so the two scores don't overlap */
+const isNarrow = canvas.width < 700;
+c.font = `${isNarrow ? 4 : 9}rem 'Akaya Telivigala', cursive`;
 c.fillStyle = "black";
-c.fillText(score/2, 7 * canvas.width / 8, canvas.height / 8);
-c.font = "3rem 'Akaya Telivigala', cursive";
+c.fillText(score/2, (isNarrow ? 6 : 7) * canvas.width / 8, canvas.height / 8);
+c.font = `${isNarrow ? 1.5 : 3}rem 'Akaya Telivigala', cursive`;
 c.fillText(`High Score : ${highScoreValue}`, canvas.height / 12, canvas.height / 12)
 };
 
