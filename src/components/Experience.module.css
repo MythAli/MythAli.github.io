@@ -1,0 +1,43 @@
+.entry {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 0.75rem clamp(2rem, 5vw, 5rem);
+  padding: 2rem 0;
+}
+
+.entry + .entry {
+  border-top: 1px solid var(--line);
+}
+
+.entry h3 {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.entry .place {
+  margin-top: 0.4rem;
+  font-weight: 600;
+}
+
+.entry ul {
+  max-width: 40rem;
+  margin-top: 0.75rem;
+}
+
+.entry li + li {
+  margin-top: 0.5rem;
+}
+
+.subtitle {
+  margin-top: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--ink);
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+
+@media (max-width: 860px) {
+  .entry {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

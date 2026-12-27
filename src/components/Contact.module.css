@@ -1,0 +1,30 @@
+.contact {
+  padding: clamp(3rem, 6vw, 5rem) var(--gutter);
+  background-color: var(--marker);
+}
+
+.contact h2 {
+  font-size: clamp(2.75rem, 7vw, 5.5rem);
+  font-weight: 850;
+  letter-spacing: -0.045em;
+}
+
+.contact ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.75rem 2rem;
+  margin-top: 2rem;
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+
+.contact a {
+  display: inline-block;
+  padding: 0.4rem 0;
+  text-underline-offset: 0.25em;
+}
+
+.contact a:hover {
+  text-decoration-thickness: 3px;
+}

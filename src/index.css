@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+  font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+
+  --ink: rgb(23, 21, 15);
+  --soft-ink: rgb(92, 87, 74);
+  --line: rgb(220, 216, 204);
+  --marker: rgb(255, 222, 59);
+  --marker-dark: rgb(245, 205, 20);
+  --editor: rgb(36, 36, 36); /* The background of the displayed code */
+  --gutter: max(1.25rem, 5vw);
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: white;
+  color: var(--ink);
+  font-family: "Hanken Grotesk Variable", "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  overflow-x: clip;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* Marks text that still needs to be filled in from "src/data/profile.js" */
+.placeholder {
+  border: 1px dashed var(--soft-ink);
+  border-radius: 4px;
+  padding: 0 0.35em;
+  color: var(--soft-ink);
+  font-weight: 400;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}

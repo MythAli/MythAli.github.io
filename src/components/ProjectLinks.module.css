@@ -1,0 +1,36 @@
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  font-weight: 700;
+  text-underline-offset: 0.25em;
+}
+
+.links .main_link {
+  padding: 0 1.1rem;
+  border-radius: 6px;
+  background-color: var(--ink);
+  color: white;
+  text-decoration: none;
+  transition: background-color 100ms;
+}
+
+.links .main_link:hover {
+  background-color: rgb(64, 60, 48);
+}
+
+.links p {
+  width: 100%;
+  max-width: 26rem;
+  color: var(--soft-ink);
+  font-size: 1rem;
+}

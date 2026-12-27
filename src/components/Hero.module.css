@@ -1,0 +1,86 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  height: calc(100vh - 3.5rem);
+  min-height: 34rem;
+  max-height: 52rem;
+}
+
+.hero .intro {
+  align-self: center;
+  padding: 3rem var(--gutter);
+}
+
+.hero h1 {
+  font-size: clamp(3.25rem, 7.6vw, 7.5rem);
+  font-weight: 850;
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+}
+
+.hero .role {
+  margin-top: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.hero .about {
+  margin-top: 0.5rem;
+  max-width: 30rem;
+  font-size: 1.25rem;
+  line-height: 1.45;
+}
+
+.hero .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.hero .actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: 0 1.4rem;
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 100ms;
+}
+
+.hero .actions .main_btn {
+  background-color: var(--ink);
+  color: white;
+}
+
+.hero .actions .main_btn:hover {
+  background-color: rgb(64, 60, 48);
+}
+
+.hero .actions .second_btn:hover {
+  background-color: var(--marker);
+}
+
+.hero .source {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+}
+
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    height: auto;
+    max-height: none;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.5rem, 17vw, 7.5rem);
+  }
+
+  .hero .source {
+    height: 24rem;
+  }
+}

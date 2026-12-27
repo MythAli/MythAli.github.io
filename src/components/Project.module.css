@@ -1,0 +1,50 @@
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 1.5rem clamp(2rem, 5vw, 5rem);
+  padding: 2.5rem 0;
+}
+
+.project + .project {
+  border-top: 1px solid var(--line);
+}
+
+.project h3 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 800;
+}
+
+.project .context {
+  margin-top: 0.5rem;
+  color: var(--soft-ink);
+}
+
+.project .summary {
+  margin-top: 1rem;
+  max-width: 28rem;
+  font-size: 1.25rem;
+  line-height: 1.45;
+}
+
+.project .points li {
+  max-width: 40rem;
+}
+
+.project .points li + li {
+  margin-top: 0.75rem;
+}
+
+.project .tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin-top: 1.25rem;
+  color: var(--soft-ink);
+  font-size: 1rem;
+}
+
+@media (max-width: 860px) {
+  .project {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

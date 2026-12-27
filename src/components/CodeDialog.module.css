@@ -1,0 +1,38 @@
+.dialog {
+  width: min(56rem, 100vw - 2rem);
+  height: min(46rem, 100dvh - 2rem);
+  max-width: none;
+  max-height: none;
+  margin: auto;
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: var(--editor);
+}
+
+.dialog::backdrop {
+  background-color: rgba(23, 21, 15, 0.6);
+}
+
+.dialog .content {
+  display: flex;
+  height: 100%;
+}
+
+.dialog button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 3rem;
+  border: none;
+  background: none;
+}
+
+.dialog button:hover {
+  background-color: rgb(75, 75, 75);
+}
+
+.dialog button:focus-visible {
+  outline-color: white;
+  outline-offset: -3px;
+}
